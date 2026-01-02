@@ -1,0 +1,1 @@
+E:\11_REACT\EmployeeManagementSystem\employeemanagementsystem.client\obj\Debug\employeemanagementsystem.client.esproj.CoreCompileInputs.cache

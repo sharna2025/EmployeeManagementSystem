@@ -1,0 +1,269 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\11_REACT\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.server\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|solutionrelative:employeemanagementsystem.server\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.client\\src\\components\\employeelist.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|solutionrelative:employeemanagementsystem.client\\src\\components\\employeelist.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.server\\models\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|solutionrelative:employeemanagementsystem.server\\models\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.server\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|solutionrelative:employeemanagementsystem.server\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|solutionrelative:employeemanagementsystem.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|solutionrelative:employeemanagementsystem.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{49EA23BA-3ACF-1D87-5645-C61B7802D319}|EmployeeManagementSystem.Server\\EmployeeManagementSystem.Server.csproj|solutionrelative:employeemanagementsystem.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.client\\src\\components\\employeeform.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|solutionrelative:employeemanagementsystem.client\\src\\components\\employeeform.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.client\\.vscode\\launch.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|solutionrelative:employeemanagementsystem.client\\.vscode\\launch.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.client\\employeemanagementsystem.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|solutionrelative:employeemanagementsystem.client\\employeemanagementsystem.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.client\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|solutionrelative:employeemanagementsystem.client\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.client\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|solutionrelative:employeemanagementsystem.client\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.client\\src\\models\\types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|solutionrelative:employeemanagementsystem.client\\src\\models\\types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.client\\src\\components\\navbar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|solutionrelative:employeemanagementsystem.client\\src\\components\\navbar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|e:\\11_react\\employeemanagementsystem\\employeemanagementsystem.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{169A3DF3-2598-2970-11E7-EA69ED6D992C}|employeemanagementsystem.client\\employeemanagementsystem.client.esproj|solutionrelative:employeemanagementsystem.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Server\\Controllers\\EmployeesController.cs",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Server\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwCMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T06:54:42.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Models\\Dtos\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Server\\Models\\Dtos\\EmployeeDto.cs",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Models\\Dtos\\EmployeeDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Server\\Models\\Dtos\\EmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T06:37:07.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Server\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeManagementSystem.Server\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T18:55:01.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeForm.tsx",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\components\\EmployeeForm.tsx",
+              "RelativeDocumentMoniker": "employeemanagementsystem.client\\src\\components\\EmployeeForm.tsx",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\components\\EmployeeForm.tsx",
+              "RelativeToolTip": "employeemanagementsystem.client\\src\\components\\EmployeeForm.tsx",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAkwFkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-19T20:33:51.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeList.tsx",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\components\\EmployeeList.tsx",
+              "RelativeDocumentMoniker": "employeemanagementsystem.client\\src\\components\\EmployeeList.tsx",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\components\\EmployeeList.tsx",
+              "RelativeToolTip": "employeemanagementsystem.client\\src\\components\\EmployeeList.tsx",
+              "ViewState": "AgIAADwAAAAAAAAAAAAswFcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-20T05:04:13.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Server\\appsettings.json",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\appsettings.json",
+              "RelativeToolTip": "EmployeeManagementSystem.Server\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T18:54:54.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Server\\Program.cs",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Program.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Server\\Program.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAADIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T05:50:41.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbModels.cs",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Models\\DbModels.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Server\\Models\\DbModels.cs",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\EmployeeManagementSystem.Server\\Models\\DbModels.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Server\\Models\\DbModels.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwBMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:30:36.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launch.json",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\.vscode\\launch.json",
+              "RelativeDocumentMoniker": "employeemanagementsystem.client\\.vscode\\launch.json",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\.vscode\\launch.json",
+              "RelativeToolTip": "employeemanagementsystem.client\\.vscode\\launch.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-20T05:05:52.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "employeemanagementsystem.client.esproj",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\employeemanagementsystem.client.esproj",
+              "RelativeDocumentMoniker": "employeemanagementsystem.client\\employeemanagementsystem.client.esproj",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\employeemanagementsystem.client.esproj",
+              "RelativeToolTip": "employeemanagementsystem.client\\employeemanagementsystem.client.esproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-19T17:06:52.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "index.css",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\index.css",
+              "RelativeDocumentMoniker": "employeemanagementsystem.client\\src\\index.css",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\index.css",
+              "RelativeToolTip": "employeemanagementsystem.client\\src\\index.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-19T17:36:59.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Navbar.tsx",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\components\\Navbar.tsx",
+              "RelativeDocumentMoniker": "employeemanagementsystem.client\\src\\components\\Navbar.tsx",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\components\\Navbar.tsx",
+              "RelativeToolTip": "employeemanagementsystem.client\\src\\components\\Navbar.tsx",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwE4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-19T17:54:06.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "types.ts",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\models\\types.ts",
+              "RelativeDocumentMoniker": "employeemanagementsystem.client\\src\\models\\types.ts",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\models\\types.ts",
+              "RelativeToolTip": "employeemanagementsystem.client\\src\\models\\types.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-19T20:29:26.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.tsx",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\App.tsx",
+              "RelativeDocumentMoniker": "employeemanagementsystem.client\\src\\App.tsx",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\App.tsx",
+              "RelativeToolTip": "employeemanagementsystem.client\\src\\App.tsx",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-19T17:53:09.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "main.tsx",
+              "DocumentMoniker": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\main.tsx",
+              "RelativeDocumentMoniker": "employeemanagementsystem.client\\src\\main.tsx",
+              "ToolTip": "E:\\11_REACT\\EmployeeManagementSystem\\employeemanagementsystem.client\\src\\main.tsx",
+              "RelativeToolTip": "employeemanagementsystem.client\\src\\main.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-19T17:57:07.366Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

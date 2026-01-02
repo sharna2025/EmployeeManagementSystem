@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="employeemanagementsystem.client/employeemanagementsystem.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="EmployeeManagementSystem.Server/EmployeeManagementSystem.Server.csproj" />
+</Solution>
